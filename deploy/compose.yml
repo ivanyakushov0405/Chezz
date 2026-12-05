@@ -84,7 +84,7 @@ services:
     pids_limit: 512
 
   db:
-    image: postgres:18
+    image: postgres:19
     restart: unless-stopped
     logging: *logging
     env_file: ${CHEZZ_ROOT:-/srv/chezz}/env/prod.env
@@ -123,7 +123,7 @@ services:
     pids_limit: 256
 
   db-staging:
-    image: postgres:18
+    image: postgres:19
     profiles: [staging]
     restart: unless-stopped
     logging: *logging

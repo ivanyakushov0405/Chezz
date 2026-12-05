@@ -6,7 +6,7 @@ name: chezz-test
 
 services:
   db-test:
-    image: postgres:18
+    image: postgres:19
     environment:
       POSTGRES_USER: chezz
       POSTGRES_PASSWORD: chezz
